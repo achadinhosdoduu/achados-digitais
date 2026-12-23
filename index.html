@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Achados Digitais — Cursos, ebooks e receitas digitais</title>
+<meta name="description" content="Descubra cursos online, ebooks e receitas digitais selecionados. Pagamento e acesso somente pela Kiwify oficial.">
+<meta property="og:title" content="Achados Digitais">
+<meta property="og:description" content="Cursos, ebooks e receitas digitais selecionados para você aprender no seu ritmo.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#071633">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071633'/%3E%3Cpath d='M32 12 L48 50 H40 L32 28 L24 50 H16 Z' fill='%23d4af37'/%3E%3Ccircle cx='47' cy='16' r='4' fill='%23f2d98c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#produtos">Ir para os produtos</a>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="Achados Digitais, início">
+    <span class="logo" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M32 10 L50 52 H41 L32 27 L23 52 H14 Z" fill="currentColor"/><circle cx="48" cy="14" r="4.5" fill="#f2d98c"/></svg></span>
+    <span class="marca-texto">ACHADOS <strong>DIGITAIS</strong></span>
+  </a>
+  <nav class="menu" aria-label="Navegação principal">
+    <a href="#inicio">Início</a>
+    <a href="#categorias">Categorias</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#como-funciona">Como funciona</a>
+  </nav>
+  <a class="topo-cta" href="#produtos">Explorar</a>
+</header>
+
+<main id="inicio">
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-titulo">
+    <div class="hero-luz" aria-hidden="true"></div>
+    <div class="hero-grade" aria-hidden="true"></div>
+    <div class="flutuante f1" aria-hidden="true"><span>▶</span><small>Curso online</small></div>
+    <div class="flutuante f2" aria-hidden="true"><span>▤</span><small>Ebook</small></div>
+    <div class="flutuante f3" aria-hidden="true"><span>✦</span><small>Receitas</small></div>
+    <div class="flutuante f4" aria-hidden="true"><span>◆</span><small>Digital</small></div>
+
+    <div class="hero-conteudo revelar">
+      <p class="hero-selo">Plataforma de descoberta digital</p>
+      <h1 id="hero-titulo">Aprenda algo novo,<br><span class="ouro">direto do celular.</span></h1>
+      <p class="hero-texto">Cursos online, ebooks e receitas digitais selecionados em um só lugar — com acesso pela Kiwify oficial, sem sair de casa.</p>
+      <div class="hero-botoes">
+        <a class="botao botao-ouro" href="#produtos">Ver produtos digitais</a>
+        <a class="botao botao-vidro" href="#categorias">Explorar categorias</a>
+      </div>
+      <ul class="hero-confianca">
+        <li>Pagamento só na Kiwify oficial</li>
+        <li>Link de afiliado identificado</li>
+        <li>Acesso digital, sem frete</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CATEGORIAS -->
+  <section class="secao" id="categorias" aria-labelledby="cat-titulo">
+    <div class="secao-cabeca revelar">
+      <p class="kicker">Categorias</p>
+      <h2 id="cat-titulo">Escolha por onde começar</h2>
+      <p>Só mostramos categoria que já tem produto real na vitrine. Novas categorias entram quando houver produto de verdade nelas.</p>
+    </div>
+    <div class="categorias" id="categorias-grade">
+      <a class="categoria revelar" href="#produtos" data-cat="Beleza e Estética">
+        <span class="cat-icone" aria-hidden="true">✿</span>
+        <strong>Beleza e Estética</strong>
+        <small>1 produto</small>
+      </a>
+      <a class="categoria revelar" href="#produtos" data-cat="Culinária">
+        <span class="cat-icone" aria-hidden="true">♨</span>
+        <strong>Culinária</strong>
+        <small>2 produtos</small>
+      </a>
+      <a class="categoria revelar" href="#produtos" data-cat="Artesanato">
+        <span class="cat-icone" aria-hidden="true">✂</span>
+        <strong>Artesanato</strong>
+        <small>1 produto</small>
+      </a>
+    </div>
+  </section>
+
+  <!-- PRODUTOS -->
+  <section class="secao secao-produtos" id="produtos" aria-labelledby="prod-titulo">
+    <div class="secao-cabeca revelar">
+      <p class="kicker">Vitrine digital</p>
+      <h2 id="prod-titulo">Produtos digitais selecionados</h2>
+      <p>Preços conferidos em 22/12/2026. O valor final é sempre o da página oficial do produtor.</p>
+    </div>
+    <div class="ferramentas revelar" role="search">
+      <label class="busca">
+        <span class="busca-icone" aria-hidden="true">⌕</span>
+        <span class="sr-only">Pesquisar produtos pelo nome ou descrição</span>
+        <input type="search" id="busca" inputmode="search" enterkeyhint="search" placeholder="Pesquisar curso, ebook, receita…" autocomplete="off">
+      </label>
+      <label class="ordenar">
+        <span>Ordenar</span>
+        <select id="ordenar">
+          <option value="relevancia">Relevância</option>
+          <option value="menor-preco">Menor preço</option>
+          <option value="maior-preco">Maior preço</option>
+          <option value="nome">Nome (A–Z)</option>
+        </select>
+      </label>
+    </div>
+    <div class="filtros revelar">
+      <div class="filtro-grupo" aria-label="Filtrar por categoria">
+        <span class="filtro-rotulo">Categoria</span>
+        <div class="chips" id="chips-categoria"></div>
+      </div>
+      <div class="filtro-grupo" aria-label="Filtrar por formato">
+        <span class="filtro-rotulo">Formato</span>
+        <div class="chips" id="chips-formato"></div>
+      </div>
+    </div>
+    <div class="resultados-linha revelar">
+      <p id="contagem-resultados" aria-live="polite"></p>
+      <button type="button" class="limpar" id="limpar-filtros" hidden>Limpar filtros ✕</button>
+    </div>
+    <div class="grade" id="grade-produtos"></div>
+    <div class="vazio" id="sem-resultados" hidden>
+      <span class="vazio-icone" aria-hidden="true">⌕</span>
+      <h3>Nenhum produto encontrado</h3>
+      <p>Não achamos nada com essa combinação. Tente outra palavra ou limpe os filtros para ver toda a vitrine.</p>
+      <button type="button" class="botao botao-ouro" id="vazio-limpar">Limpar filtros e ver tudo</button>
+    </div>
+    <p class="aviso-afiliado revelar">Transparência: os botões levam à página oficial do produtor por um <strong>link de afiliado</strong>. Você não paga nada a mais por isso.</p>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section class="secao" id="como-funciona" aria-labelledby="como-titulo">
+    <div class="secao-cabeca revelar">
+      <p class="kicker">Como funciona</p>
+      <h2 id="como-titulo">Simples, do clique ao acesso</h2>
+    </div>
+    <ol class="passos">
+      <li class="passo revelar"><span class="passo-num">1</span><strong>Escolha o produto</strong><p>Veja o formato — curso online, ebook ou receitas — antes de decidir.</p></li>
+      <li class="passo revelar"><span class="passo-num">2</span><strong>Abra a página oficial</strong><p>O botão leva você ao produtor, na Kiwify, para conferir todos os detalhes.</p></li>
+      <li class="passo revelar"><span class="passo-num">3</span><strong>Pague e acesse online</strong><p>Pagamento e entrega do acesso acontecem somente pela Kiwify oficial.</p></li>
+    </ol>
+  </section>
+
+  <!-- CONFIANÇA -->
+  <section class="secao confianca revelar" aria-labelledby="conf-titulo">
+    <h2 id="conf-titulo">Compra segura, sem atalho estranho</h2>
+    <p>Nunca pedimos Pix, cartão ou senha por fora. Se alguém pedir pagamento fora da Kiwify oficial em nome desta vitrine, não pague — é golpe.</p>
+    <a class="botao botao-ouro" href="#produtos">Voltar aos produtos</a>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="rodape-marca">
+    <span class="logo" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M32 10 L50 52 H41 L32 27 L23 52 H14 Z" fill="currentColor"/><circle cx="48" cy="14" r="4.5" fill="#f2d98c"/></svg></span>
+    <div><strong>ACHADOS DIGITAIS</strong><small>Cursos, ebooks e receitas digitais selecionados.</small></div>
+  </div>
+  <nav aria-label="Rodapé">
+    <a href="#categorias">Categorias</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#como-funciona">Como funciona</a>
+  </nav>
+  <p class="rodape-legal">Vitrine de afiliado. Os produtos são de seus respectivos produtores e a venda, o pagamento e o acesso acontecem na Kiwify oficial.</p>
+</footer>
+
+<script src="produtos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+// ACHADOS DIGITAIS — produtos reais (Etapa 2, prévia local, não publicado)
+// Preços conferidos em 20/12/2026. Reconferir antes de qualquer publicação.
+window.PRODUTOS = [
+  {
+    id: "curso-nails-express",
+    nome: "Curso Nails Express",
+    formato: "Curso online",
+    categoria: "Beleza e Estética",
+    descricao: "Curso online de unhas para aprender técnicas de nail design no seu ritmo.",
+    preco: "a partir de R$ 9,90",
+    imagem: "assets/nails.svg",
+    alt: "Capa do Curso Nails Express, curso online de unhas",
+    link: "https://pay.kiwify.com.br/HShIxeT?afid=InzHnrX7",
+    selo: ""
+  },
+  {
+    id: "panetone-lucrativo",
+    nome: "Panetone Lucrativo",
+    formato: "Ebook",
+    categoria: "Culinária",
+    descricao: "Ebook de receitas de panetone artesanal, com bônus de brigadeiro gourmet e balas de coco.",
+    preco: "R$ 17,90",
+    imagem: "assets/panetone.svg",
+    alt: "Capa do ebook Panetone Lucrativo, receitas de panetone artesanal",
+    link: "https://pay.kiwify.com.br/TUkVrgQ?afid=8nZIi3p5",
+    selo: "Especial de Natal"
+  },
+  {
+    id: "amigurumi-criativo",
+    nome: "Amigurumi Criativo",
+    formato: "Receitas de crochê",
+    categoria: "Artesanato",
+    descricao: "Pacote de receitas de amigurumi para criar peças de crochê passo a passo.",
+    preco: "a partir de R$ 10,00",
+    notaPreco: "plano básico; há outras opções na página oficial",
+    imagem: "assets/amigurumi.svg",
+    alt: "Capa do Amigurumi Criativo, receitas de crochê",
+    link: "https://kiwify.app/rluZR1N?afid=dbXGrRXe",
+    selo: ""
+  },
+  {
+    id: "super-receitas-donuts",
+    nome: "Super Receitas Donuts Americanos",
+    formato: "Receitas",
+    categoria: "Culinária",
+    descricao: "30 receitas de donuts americanos mais bônus, segundo o produtor.",
+    preco: "R$ 39,90",
+    imagem: "assets/donuts.svg",
+    alt: "Capa do Super Receitas Donuts Americanos",
+    link: "https://kiwify.app/sQpE6eT?afid=V18YHmmw",
+    selo: ""
+  },
+  {
+    id: "planilha-financeira",
+    nome: "Planilha de Controle Financeiro Pessoal 2.0",
+    formato: "Ferramenta digital",
+    categoria: "Finanças e Negócios",
+    descricao: "Planilha para organizar receitas, despesas e metas, com gráficos e tutoriais do produtor.",
+    preco: "R$ 59,90",
+    imagem: "assets/planilha-financeira.svg",
+    alt: "Capa de Planilha de Controle Financeiro Pessoal 2.0",
+    link: "https://pay.kiwify.com.br/vTO5aL1?afid=jgIbXm3A",
+    selo: "Novo"
+  },
+  {
+    id: "fichas-treino-pro",
+    nome: "Fichas de Treino Pro",
+    formato: "Treinamento",
+    categoria: "Saúde e Bem-estar",
+    descricao: "Fichas de treino por objetivo e nível, do iniciante ao avançado, segundo o produtor.",
+    preco: "R$ 37,00",
+    imagem: "assets/fichas-treino-pro.svg",
+    alt: "Capa de Fichas de Treino Pro",
+    link: "https://kiwify.app/fr2D2QE?afid=tgc5055t",
+    selo: "Novo"
+  },
+  {
+    id: "ingles-viagens",
+    nome: "Curso de Inglês para Viagens",
+    formato: "Curso online",
+    categoria: "Educação e Carreira",
+    descricao: "Frases reais para aeroporto, hotel e restaurante, com pronúncia adaptada para brasileiros.",
+    preco: "R$ 47,00",
+    imagem: "assets/ingles-viagens.svg",
+    alt: "Capa de Curso de Inglês para Viagens",
+    link: "https://kiwify.app/4qDr4gA?afid=yKkhh1qd",
+    selo: "Novo"
+  },
+  {
+    id: "english-output",
+    nome: "English Output — Study Plan",
+    formato: "Guia de estudos",
+    categoria: "Educação e Carreira",
+    descricao: "Cronograma de estudos para destravar o inglês falado, 20 minutos por dia.",
+    preco: "R$ 57,00",
+    imagem: "assets/english-output.svg",
+    alt: "Capa de English Output — Study Plan",
+    link: "https://kiwify.app/80XTKxy?afid=Du3fLTes",
+    selo: "Novo"
+  },
+  {
+    id: "conserto-celular",
+    nome: "Curso de Conserto de Celular para Iniciantes",
+    formato: "Curso online",
+    categoria: "Educação e Carreira",
+    descricao: "Curso de manutenção de celulares: telas, baterias, solda e principais defeitos.",
+    preco: "R$ 47,00",
+    imagem: "assets/conserto-celular.svg",
+    alt: "Capa de Curso de Conserto de Celular para Iniciantes",
+    link: "https://kiwify.app/9uI4I1J?afid=yCuu9X5e",
+    selo: "Novo"
+  },
+  {
+    id: "beauty-magic",
+    nome: "Beauty Magic — Curso de Automaquiagem",
+    formato: "Curso online",
+    categoria: "Beleza e Estética",
+    descricao: "Curso de automaquiagem para aprender técnicas no seu ritmo.",
+    preco: "R$ 45,00",
+    imagem: "assets/beauty-magic.svg",
+    alt: "Capa de Beauty Magic — Curso de Automaquiagem",
+    link: "https://kiwify.app/NvZ18NU?afid=NQ8bWDCh",
+    selo: "Novo"
+  },
+  {
+    id: "metodo-rb",
+    nome: "Método RB Start — Barber",
+    formato: "Curso online",
+    categoria: "Beleza e Estética",
+    descricao: "Cortes com penteado, degradê e platinado passo a passo para barbeiros.",
+    preco: "R$ 49,90",
+    imagem: "assets/metodo-rb.svg",
+    alt: "Capa de Método RB Start — Barber",
+    link: "https://kiwify.app/NbID4Qi?afid=SLqgsH9e",
+    selo: "Novo"
+  },
+  {
+    id: "geladinhos",
+    nome: "Treinamento Geladinhos Gourmet",
+    formato: "Curso online",
+    categoria: "Culinária",
+    descricao: "Receitas de geladinhos gourmet com precificação e bônus, segundo o produtor.",
+    preco: "R$ 47,00",
+    imagem: "assets/geladinhos.svg",
+    alt: "Capa de Treinamento Geladinhos Gourmet",
+    link: "https://kiwify.app/Po4hG2h?afid=7xfa0L7K",
+    selo: "Novo"
+  },
+  {
+    id: "receitas-pet",
+    nome: "30 Receitas Saudáveis para Pet",
+    formato: "Ebook",
+    categoria: "Outros produtos digitais",
+    descricao: "Receitas caseiras para variar a alimentação do seu cão, com bônus do produtor.",
+    preco: "R$ 19,90",
+    imagem: "assets/receitas-pet.svg",
+    alt: "Capa de 30 Receitas Saudáveis para Pet",
+    link: "https://kiwify.app/7zH9zNi?afid=lsMBgPkT",
+    selo: "Novo"
+  },
+  {
+    id: "cactos-suculentas",
+    nome: "Cactos e Suculentas",
+    formato: "Ebook",
+    categoria: "Outros produtos digitais",
+    descricao: "Guia de cultivo de cactos e suculentas: substrato, rega, cores e mudas.",
+    preco: "R$ 9,90",
+    imagem: "assets/cactos-suculentas.svg",
+    alt: "Capa de Cactos e Suculentas",
+    link: "https://kiwify.app/6J3c98e?afid=cZbOGP4U",
+    selo: "Novo"
+  }
+];
